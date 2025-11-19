@@ -8,6 +8,6 @@
 	Он находится - JAVAMATRIX_FINAL/build/libs
 	Для запуска в CMD - Необходимо указать путь до .jar файла, после чего командой java -jar 	JAVAMATRIX_FINAL-1.0-SNAPSHOT.jar запустить программу.
 
-	2.3 Для запуска на macOS - нужно использовать - JAVAMATRIX_FINAL-1.0-SNAPSHOT.jar .
+	2.3 Для запуска на macOS / linux - нужно использовать - JAVAMATRIX_FINAL-1.0-SNAPSHOT.jar .
 	Он находится - JAVAMATRIX_FINAL/build/libs
 	Для запуска в CMD - Необходимо указать путь до .jar файла, после чего командой java -jar 	JAVAMATRIX_FINAL-1.0-SNAPSHOT.jar запустить программу.
